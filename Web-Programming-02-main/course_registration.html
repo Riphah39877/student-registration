@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Course Registration</title>
+<style>
+body{font-family:Poppins,Arial,sans-serif;background:#f2f6fa;margin:0}
+header{background:#0066cc;color:white;text-align:center;padding:15px 0;font-size:22px;letter-spacing:1px}
+.container{max-width:850px;margin:40px auto;background:white;border-radius:10px;padding:25px;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
+form{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+input,button{padding:10px;border-radius:6px;border:1px solid #ccc}
+button{background:#0066cc;color:white;border:none;font-size:15px;grid-column:1/-1;cursor:pointer}
+button:hover{background:#004d99}
+table{width:100%;border-collapse:collapse;margin-top:25px}
+th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+th{background:#f1f1f1}
+tr:hover{background:#f9f9f9}
+</style>
+</head>
+<body>
+<header>Course Registration</header>
+<div class="container">
+<form>
+<input type="text" placeholder="Course Code" required>
+<input type="text" placeholder="Course Title" required>
+<input type="number" placeholder="Credits" min="1" required>
+<button type="submit">Add Course</button>
+</form>
+
+<table>
+<thead>
+<tr><th>ID</th><th>Code</th><th>Title</th><th>Credits</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>ENG101</td><td>English Composition</td><td>3</td></tr>
+<tr><td>2</td><td>CS105</td><td>Programming Fundamentals</td><td>4</td></tr>
+</tbody>
+</table>
+</div>
+</body>
+</html>
